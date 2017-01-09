@@ -16,5 +16,6 @@
 
 ## Other resources
 
+- [A massive source for any gamedev material](https://game-development.zeef.com/david.arcila)
 - [From prototype to game release](http://imgur.com/gallery/1oM5t/new)
 
