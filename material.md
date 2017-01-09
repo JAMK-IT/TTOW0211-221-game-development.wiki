@@ -16,3 +16,5 @@
 
 ## Other resources
 
+- [From prototype to game release](http://imgur.com/gallery/1oM5t/new)
+
