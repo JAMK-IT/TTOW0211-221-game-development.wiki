@@ -13,9 +13,9 @@
 [Physic Materials](http://docs.unity3d.com/Manual/class-PhysicMaterial.html)  
 [Asset Packages](http://docs.unity3d.com/Manual/AssetPackages.html)  
 [Tags](http://docs.unity3d.com/Manual/Tags.html)  
-[UI System](http://docs.unity3d.com/Manual/UISystem.html)
+[UI System](http://docs.unity3d.com/Manual/UISystem.html)  
 [2D Game Creation (tutorial videos)](https://unity3d.com/learn/tutorials/topics/2d-game-creation)  
-[Animation (tutorial videos)](https://unity3d.com/learn/tutorials/topics/animation)
+[Animation (tutorial videos)](https://unity3d.com/learn/tutorials/topics/animation)  
 [Navigation and Pathfinding](http://docs.unity3d.com/Manual/Navigation.html)
   
 **Scripting**  
