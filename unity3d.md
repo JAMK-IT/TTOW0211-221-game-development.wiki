@@ -3,7 +3,7 @@
 [Execution Order of Event Functions](http://docs.unity3d.com/Manual/ExecutionOrder.html)  
 [The Definitive .gitignore for Unity](http://kleber-swf.com/the-definitive-gitignore-for-unity-projects/)  
 
-### Lesson: WallBreaker 
+
 **Unity Editor**  
 [GameObject](http://docs.unity3d.com/Manual/class-GameObject.html)  
 [Component](http://docs.unity3d.com/Manual/Components.html)  
