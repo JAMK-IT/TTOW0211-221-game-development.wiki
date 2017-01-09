@@ -2,7 +2,14 @@
 
 ## Learning material
 
+### GIT
+
 - [Git guide](http://rogerdudler.github.io/git-guide/)
+- [The Definitivie gitignore for Unity3D projects](http://kleber-swf.com/the-definitive-gitignore-for-unity-projects/)
+
+### Unity3D
+
+
 - [Beginning C# Scripting in Unity3D](https://www.youtube.com/playlist?list=PLFgjYYTq6xyhtVK6VzLiFe3pmBu-XSNlX)
 - [Unity3D & Blender video (in Finnish)](https://www.youtube.com/watch?v=UsY3oqyrHao)
 - [Overview of Agile methodology](http://www.slideshare.net/hareshkarkar/overview-of-agile-methodology)
