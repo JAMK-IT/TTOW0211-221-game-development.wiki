@@ -15,6 +15,10 @@
 - [Juicy Breakout](http://grapefrukt.com/f/games/juicy-breakout/) - example of how very simple graphical effects can make a game feel more responsive and enjoyable, also check out the linked "Juice it or lose it" presentation
 - [HD Index Painting in PhotoShop](http://danfessler.com/blog/hd-index-painting-in-photoshop) - how to create pixel art -style backgrounds quickly in PhotoShop
 
+### Blender
+
+- https://github.com/JAMK-IT/iim80110-3d-mallintamisen-perusteet
+
 ### GIT
 
 - [Git guide](http://rogerdudler.github.io/git-guide/)
