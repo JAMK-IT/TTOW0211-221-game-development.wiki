@@ -2,13 +2,7 @@
 
 ## Learning material
 
-### GIT
-
-- [Git guide](http://rogerdudler.github.io/git-guide/)
-- [The Definitivie gitignore for Unity3D projects](http://kleber-swf.com/the-definitive-gitignore-for-unity-projects/)
-
 ### Unity3D
-
 
 - [Beginning C# Scripting in Unity3D](https://www.youtube.com/playlist?list=PLFgjYYTq6xyhtVK6VzLiFe3pmBu-XSNlX)
 - [Unity3D & Blender video (in Finnish)](https://www.youtube.com/watch?v=UsY3oqyrHao)
@@ -19,6 +13,11 @@
 - [Dota 2 Character Art Guide](http://media.steampowered.com/apps/dota2/workshop/Dota2CharacterArtGuide.pdf) - very good and brief introduction to character design
 - [Juicy Breakout](http://grapefrukt.com/f/games/juicy-breakout/) - example of how very simple graphical effects can make a game feel more responsive and enjoyable, also check out the linked "Juice it or lose it" presentation
 - [HD Index Painting in PhotoShop](http://danfessler.com/blog/hd-index-painting-in-photoshop) - how to create pixel art -style backgrounds quickly in PhotoShop
+
+### GIT
+
+- [Git guide](http://rogerdudler.github.io/git-guide/)
+- [The Definitivie gitignore for Unity3D projects](http://kleber-swf.com/the-definitive-gitignore-for-unity-projects/)
 
 ### Misc
 
