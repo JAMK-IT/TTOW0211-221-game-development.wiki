@@ -27,6 +27,7 @@
 ### Post-mortems
 
 - http://poncho-game.com/?p=208
+- http://steamed.kotaku.com/what-happens-after-an-indie-game-fails-1784062530
 
 ### Misc
 
