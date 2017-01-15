@@ -37,6 +37,6 @@
 
 - [A massive source for any gamedev material](https://game-development.zeef.com/david.arcila)
 - [From prototype to game release](http://imgur.com/gallery/1oM5t/new)
-- [How to make and publish a game in 12 months](https://www.youtube.com/watch?v=4tbPbMRcMFQ)
+- [How to make and self-publish a game in 12 months](https://www.youtube.com/watch?v=4tbPbMRcMFQ)
 - Our library has also some books about game development!
 
