@@ -24,7 +24,7 @@
 - [Git guide](http://rogerdudler.github.io/git-guide/)
 - [The Definitivie gitignore for Unity3D projects](http://kleber-swf.com/the-definitive-gitignore-for-unity-projects/)
 
-## Post-mortems
+### Post-mortems
 
 - http://poncho-game.com/?p=208
 
@@ -37,5 +37,6 @@
 
 - [A massive source for any gamedev material](https://game-development.zeef.com/david.arcila)
 - [From prototype to game release](http://imgur.com/gallery/1oM5t/new)
+- [How to make and publish a game in 12 months](https://www.youtube.com/watch?v=4tbPbMRcMFQ)
 - Our library has also some books about game development!
 
