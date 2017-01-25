@@ -10,6 +10,7 @@
 
 ### Graphics
 
+- [Creating a cel-shaded 2D Link](https://docs.google.com/presentation/d/1HEkCwuCK6SBzXmaY-UQE33HC8nkCUyhoglJC54BHiGQ/edit#slide=id.p)
 - [Vertex PDF Magazines](http://artbypapercut.com/) -  detailed step-by-step walkthroughs by professional game artists
 - [Dota 2 Character Art Guide](http://media.steampowered.com/apps/dota2/workshop/Dota2CharacterArtGuide.pdf) - very good and brief introduction to character design
 - [Juicy Breakout](http://grapefrukt.com/f/games/juicy-breakout/) - example of how very simple graphical effects can make a game feel more responsive and enjoyable, also check out the linked "Juice it or lose it" presentation
