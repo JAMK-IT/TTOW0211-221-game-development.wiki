@@ -1,5 +1,9 @@
 # Pre-course Assignments
 
+We have very limited time for the game projects on this course, so it would be really beneficial for you to study some basics of the Unity3D on your own!
+
+Also think about your personal game idea what you would like to base your project on.
+
 ## PCA1
 
 View these videos:
