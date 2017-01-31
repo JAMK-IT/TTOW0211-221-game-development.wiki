@@ -18,6 +18,8 @@ View these videos:
 4: ...  
 5: ...  
 
+Please study these subjects more, find other sources and examples.
+
 ## PCA2
 
 
