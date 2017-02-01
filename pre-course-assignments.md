@@ -1,14 +1,26 @@
 # Pre-course Assignments
 
-We have very limited time for the game projects on this course, so it would be really beneficial for you to study some basics of the Unity3D on your own!
+We have very limited time for the game projects on this course, so it would be really beneficial for you to study some basics of the Unity3D on your own! We also want you to join our [Slack organization](https://jamk-it.slack.com) and the course channel: #TTOW0211-221 (this is an assignment as well)
 
-Also think about your personal game idea what you would like to base your project on.
+Later on in the course you're going to have your projects on version control, so I strongly suggest you to make Github accounts if you still don't have one!
 
-## PCA1
+## Assignments
 
-Check out [these Unity3D tutorial videos](https://unity3d.com/learn/tutorials/topics/interface-essentials) and study the subjects under the subtitles: **Using the Unity Interface** & **Essential Unity Concepts**  
+Install Unity3D on your PC. You can use computers here in Dynamo as well. Unity should be installed at least in D330 and in project rooms 322b and 406abc.
 
-Then answer the following questions:
+Check out [these Unity3D tutorial videos](https://unity3d.com/learn/tutorials/topics/interface-essentials) and study the subjects under the subtitles: **Using the Unity Interface** & **Essential Unity Concepts**
+
+Then do the [Unity3D Roll-a-Ball tutorial project](https://unity3d.com/learn/tutorials/projects/roll-ball-tutorial). It will teach you the core basics of game development and programming in Unity3D.
+
+### Assignments PCA1
+
+Join our [Slack](https://jamk-it.slack.com) and the course channel: #TTOW0211-221 and shout something for us so we know youre here. Slack is the main communication platform we're using in this course (and other courses as well).
+
+Return a .txt file in Optima where you tell us your Slack nickname!
+
+### Assignment PCA2
+
+Answer the following questions:
 
 1: What is GameObject?  
 2: What is Prefab?  
@@ -18,6 +30,8 @@ Then answer the following questions:
 
 Please study these subjects more, find other sources and examples.
 
-## PCA2
+Return your answers in Optima as .txt file!
+
+### Assignment PCA3
 
 
