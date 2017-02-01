@@ -1,6 +1,6 @@
 # Pre-course Assignments
 
-We have very limited time for the game projects on this course, so it would be really beneficial for you to study some basics of the Unity3D on your own! We also want you to join our [Slack organization](https://jamk-it.slack.com) and the course channel: #TTOW0211-221 (this is an assignment as well)
+We have very limited time for the game projects on this course, so it would be really beneficial for you to study some basics of the Unity3D on your own! We also want you to join our [Slack organization](https://jamk-it.slack.com) and the course channel: #TTOW0211-221 (this is an assignment as well). If you have any questions about anything you can ask us @paavonelimarkka and @huojo over there!
 
 Later on in the course you're going to have your projects on version control, so I strongly suggest you to make Github accounts if you still don't have one!
 
@@ -14,7 +14,7 @@ Then do the [Unity3D Roll-a-Ball tutorial project](https://unity3d.com/learn/tut
 
 ### Assignments PCA1
 
-Join our [Slack](https://jamk-it.slack.com) and the course channel: #TTOW0211-221 and shout something for us so we know youre here. Slack is the main communication platform we're using in this course (and other courses as well).
+Join our [Slack](https://jamk-it.slack.com) and the course channel: #TTOW0211-221 and shout something for us so we know you are here. Slack is the main communication platform we're using in this course (and other courses as well).
 
 Return a .txt file in Optima where you tell us your Slack nickname!
 
