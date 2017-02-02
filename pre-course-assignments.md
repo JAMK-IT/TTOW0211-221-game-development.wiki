@@ -12,7 +12,7 @@ Check out [these Unity3D tutorial videos](https://unity3d.com/learn/tutorials/to
 
 Then do the [Unity3D Roll-a-Ball tutorial project](https://unity3d.com/learn/tutorials/projects/roll-ball-tutorial). It will teach you the core basics of game development and programming in Unity3D.
 
-You also need to start a Game Developers Journal where you log your progress and learnings during the course. It's up to you how you want to make the journal, the most important thing is that is easy for us to see it. You can make an open document on Google Drive, or use github wiki for example. You will be making entries along the course while doing various exercises.
+You also need to start a Game Developers Journal where you log your progress and learnings during the course. It's up to you how you want to make the journal, the most important thing is that it is easy for us to review it. You can make an open document on Google Drive, or use github wiki for example. You will be making entries along the course while doing various exercises.
 
 ### Assignments PCA1
 
@@ -37,6 +37,8 @@ Return your answers in Optima as .txt file!
 ### Assignment PCA3
 
 Roll-a-Ball...
+
+Make a WebGL-build of your tutorial and host it on student S-folder, on github with gh-pages, itch.io or somewhere else. Return the url to your webgl-build as a .txt file on Optima.
 
 ### Assignment PCA4
 
