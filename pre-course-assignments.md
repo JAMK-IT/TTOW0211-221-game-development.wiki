@@ -38,7 +38,7 @@ Return your answers in Optima as .txt file!
 
 Roll-a-Ball...
 
-Make a [WebGL-build](https://www.youtube.com/watch?v=rTFL3Apvz7U) of your tutorial and host it on student S-folder, on github with gh-pages, itch.io or somewhere else. Return the url to your webgl-build as a .txt file on Optima.
+Make a [WebGL-build](https://www.youtube.com/watch?v=rTFL3Apvz7U) of your tutorial and host it on student S-folder, [itch.io](https://itch.io/), on github with gh-pages or somewhere else. Return the url to your webgl-build as a .txt file on Optima.
 
 ### Assignment PCA4
 
