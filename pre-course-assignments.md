@@ -12,6 +12,8 @@ Check out [these Unity3D tutorial videos](https://unity3d.com/learn/tutorials/to
 
 Then do the [Unity3D Roll-a-Ball tutorial project](https://unity3d.com/learn/tutorials/projects/roll-ball-tutorial). It will teach you the core basics of game development and programming in Unity3D.
 
+You also need to start a Game Developers Journal where you log your progress and learnings during the course. It's up to you how you want to make the journal, the most important thing is that is easy for us to see it. You can make an open document on Google Drive, or use github wiki for example. You will be making entries along the course while doing various exercises.
+
 ### Assignments PCA1
 
 Join our [Slack](https://jamk-it.slack.com) and the course channel: #TTOW0211-221 and shout something for us so we know you are here. Slack is the main communication platform we're using in this course (and other courses as well).
@@ -40,7 +42,6 @@ Roll-a-Ball...
 
 Within your Game Developers Journal, enter at least five core game (i.e. product) ideas to be
 considered for your final Capstone Project. These do not need to be very detailed ideas, just a
-few sentences to capture the main game concept. Later, one of these ideas will be developed
-and delivered as your final Capstone Project submission
+few sentences to capture the main game concept. Later you will develop and present one of your ideas for your study group.
 
 
