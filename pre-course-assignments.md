@@ -10,7 +10,7 @@ Install Unity3D on your PC. You can use computers here in Dynamo as well. Unity 
 
 Check out [these Unity3D tutorial videos](https://unity3d.com/learn/tutorials/topics/interface-essentials) and study the subjects under the subtitles: **Using the Unity Interface** & **Essential Unity Concepts**
 
-Then do the [Unity3D Roll-a-Ball tutorial project](https://unity3d.com/learn/tutorials/projects/roll-ball-tutorial). It will teach you the core basics of game development and programming in Unity3D.
+Then do the [Unity3D Roll-a-Ball tutorial project](https://unity3d.com/learn/tutorials/projects/roll-ball-tutorial). It will teach you the core basics of game development and programming in Unity3D. Take note that there is related tutorials under every video, so if you want to study more you can check them out as well!
 
 You also need to start a Game Developers Journal where you log your progress and learnings during the course. It's up to you how you want to make the journal, the most important thing is that it is easy for us to review it. You can make an open document on Google Drive, or use github wiki for example. You will be making entries along the course while doing various exercises.
 
