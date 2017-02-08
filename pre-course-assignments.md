@@ -29,9 +29,9 @@ Answer the following questions:
 3: What are some main differences and similarities between Hierarchy and Scene view  
 4: While moving a GameObject on scene view, what difference does Global and Local axis have? When would you need to change the axis?  
 5: All GameObjects have one default component, what is it?  
-5: How can you make a variable to be adjustable from the Unity Editor in a script?  
-6: What is Rigidbody and How would you get a rigidbody component from a GameObject in a script?  
-7: Find out what does Time.deltaTime do in a script?  
+6: How can you make a variable to be adjustable from the Unity Editor in a script?  
+7: What is Rigidbody and How would you get a rigidbody component from a GameObject in a script?  
+8: Find out what does Time.deltaTime do in a script?  
 
 Please study these subjects more, find other sources and examples.
 
