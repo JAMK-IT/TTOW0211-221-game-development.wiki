@@ -24,8 +24,8 @@ Return a .txt file in Optima where you tell us your Slack nickname!
 
 Answer the following questions:
 
-1: What is GameObject?  
-2: What is Prefab?  
+1: What is GameObject? Where is it used? 
+2: What is Prefab for and how do you make one?
 3: ...  
 4: ...  
 5: ...  
