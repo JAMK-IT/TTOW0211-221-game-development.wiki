@@ -12,13 +12,13 @@ Check out [these Unity3D tutorial videos](https://unity3d.com/learn/tutorials/to
 
 Then do the [Unity3D Roll-a-Ball tutorial project](https://unity3d.com/learn/tutorials/projects/roll-ball-tutorial). It will teach you the core basics of game development and programming in Unity3D. Take note that there is related tutorials under every video, so if you want to study more you can check them out as well!
 
-You also need to start a [Game Developers Journal](http://homes.jamk.fi/~huojo/opetus/IIO50Z/LearningReport.pdf) where you log your progress and learnings during the course. It's up to you how you want to make the journal, the most important thing is that it is easy for us to review it. You can make a blog on [wordpress](https://wordpress.com/) or [blogger](https://www.blogger.com), an open document on Google Drive, or use github wiki for example. You will be making entries along the course while doing various exercises.
+You also need to start a *Game Developers Journal* where you log your progress and learning during the course. It's up to you how you want to make the journal, the most important thing is that it is easy for us to review it. You can make an open document on Google Drive, use GitHub wiki, or write a blog by using Blogger or WordPress for example. You will be making entries along the course while doing various exercises. More information in the [Learning report instructions](http://homes.jamk.fi/~huojo/opetus/IIO50Z/LearningReport.pdf).
 
-### Assignments PCA1
+### Assignment PCA1
 
-Join our [Slack](https://jamk-it.slack.com) and the course channel: #TTOW0211-221 and shout something for us so we know you are here. Slack is the main communication platform we're using in this course (and other courses as well).
+Join our [Slack](https://jamk-it.slack.com) and the course channel: #TTOW0211-221 and shout your real name so that we know you are reading these instructions and we will know who you really are. Slack is the main communication platform we're using in this course (and other courses as well).
 
-Return a .txt file in Optima where you tell us your Slack nickname!
+Return the link to your Game Developers Journal (=> Return folders => PCA1). Please write about your previous game development projects and also your preliminary idea(s) in which role(s) you want to be in the game development project.
 
 ### Assignment PCA2
 
@@ -27,23 +27,19 @@ Answer the following questions:
 1: What is GameObject? Where is it used?  
 2: What is Prefab for and how do you make one?  
 3: How can you make a variable to be adjustable from the Unity Editor?  
-4: What is Rigidbody and How would you get a rigidbody component from a GameObject in a script?  
+4: What is Rigidbody and How would you get a rigidbody component from a GameObject in a script?
 5: Find out what does Time.deltaTime do?
 
 Please study these subjects more, find other sources and examples.
 
-Return your answers in Optima as .txt file!
+Return your answers in Optima as .txt file (=> Return folders => PCA2)!
 
 ### Assignment PCA3
 
 Roll-a-Ball...
 
-Make a [WebGL-build](https://www.youtube.com/watch?v=rTFL3Apvz7U) of your tutorial and host it on student S-folder, [itch.io](https://itch.io/), [gamebucket.io](http://gamebucket.io/), on github with gh-pages or somewhere else. Return the url to your webgl-build as a .txt file on Optima.
+Make a [WebGL-build](https://www.youtube.com/watch?v=rTFL3Apvz7U) of your tutorial and host it on student S-folder, [itch.io](https://itch.io/), [gamebucket.io](http://gamebucket.io/), on GitHub with gh-pages or somewhere else. Return the url to your webgl-build as a .txt file on Optima (=> Return folders => PCA3).
 
 ### Assignment PCA4
 
-Within your Game Developers Journal, enter at least five core game (i.e. product) ideas to be
-considered for your final Capstone Project. These do not need to be very detailed ideas, just a
-few sentences to capture the main game concept. Later you will develop and present one of your ideas for your study group.
-
-
+Within your Game Developers Journal, enter at least five core game (i.e. product) ideas to be considered for your final Capstone Project. These do not need to be very detailed ideas, just a few sentences to capture the main game concept. Later you will present one of your ideas for your study group and you will choose the "best" one to be developed further.
