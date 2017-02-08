@@ -46,3 +46,5 @@ Make a [WebGL-build](https://www.youtube.com/watch?v=rTFL3Apvz7U) of your tutori
 ### Assignment PCA4
 
 Within your Game Developers Journal, enter at least five core game (i.e. product) ideas to be considered for your final Capstone Project. These do not need to be very detailed ideas, just a few sentences to capture the main game concept. Later you will present one of your ideas for your study group and you will choose the "best" one to be developed further.
+
+Also make an entry where use mind-mapping techniques to illustrate your top two or three ideas. At this point, you should focus on producing a high level mind-map, illustrating only a few levels deep.
