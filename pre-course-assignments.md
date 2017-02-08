@@ -27,7 +27,7 @@ Answer the following questions:
 1: What is GameObject? Where is it used?  
 2: What is Prefab for and how do you make one?  
 3: How can you make a variable to be adjustable from the Unity Editor?  
-4: What is Rigidbody and How would you get a rigidbody component from a GameObject in a script?
+4: What is Rigidbody and How would you get a rigidbody component from a GameObject in a script?  
 5: Find out what does Time.deltaTime do?
 
 Please study these subjects more, find other sources and examples.
