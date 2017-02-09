@@ -14,7 +14,3 @@
 - [Game Project Plan](game-project-plan)
 - [Game Design Document](game-design-document)
 
-## Misc
-
-- [Unity3D](unity3d)
-
