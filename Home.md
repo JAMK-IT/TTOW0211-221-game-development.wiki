@@ -5,9 +5,14 @@
 - [Course Grading](course-grading)
 - [Learning material & resources](material)
 
-## Assignments
+## Personal Assignments
 
 - [Pre-course Assignments](pre-course-assignments)
+
+## Project Assignments
+
+- [Game Project Plan](game-project-plan)
+- [Game Design Document](game-design-document)
 
 ## Misc
 
