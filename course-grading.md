@@ -2,7 +2,7 @@
 
 **Under consruction**
 
-The Basics of Game Programming course is graded PASS or FAIL.
+The Basics of Game Programming course is graded **PASS** or **FAIL** based on the returned assignments.
 
 Game Development Project is graded 1-5...
 
