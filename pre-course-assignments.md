@@ -18,7 +18,7 @@ You also need to start a *Game Developers Journal* where you log your progress a
 
 Join our [Slack](https://jamk-it.slack.com) and the course channel: #TTOW0211-221 and shout your real name so that we know you are reading these instructions and we will know who you really are. Slack is the main communication platform we're using in this course (and other courses as well).
 
-Return the link to your Game Developers Journal (=> Return folders => PCA1). Please write about your previous game development projects and also your preliminary idea(s) in which role(s) you want to be in the game development project.
+Return the link to your Game Developers Journal ([Optima](https://optima.jamk.fi/login1?ns=0) => Return folders => PCA1). Please write about your previous game development projects and also your preliminary idea(s) in which role(s) you want to be in the game development project.
 
 ### Assignment PCA2
 
@@ -35,11 +35,11 @@ Answer the following questions:
 
 Please study these subjects more, find other sources and examples.
 
-Return your answers in Optima as .txt file (=> Return folders => PCA2)!
+Return your answers in [Optima](https://optima.jamk.fi/login1?ns=0) as .txt file (=> Return folders => PCA2)!
 
 ### Assignment PCA3
 
-Do the Roll-a-Ball tutorial from above and make a [WebGL-build](https://www.youtube.com/watch?v=rTFL3Apvz7U) of your tutorial and host it on student S-folder, [itch.io](https://itch.io/), [gamebucket.io](http://gamebucket.io/), on GitHub with gh-pages or somewhere else. Return the url to your webgl-build as a .txt file on Optima (=> Return folders => PCA3).
+Do the Roll-a-Ball tutorial from above and make a [WebGL-build](https://www.youtube.com/watch?v=rTFL3Apvz7U) of your tutorial and host it on student S-folder, [itch.io](https://itch.io/), [gamebucket.io](http://gamebucket.io/), on GitHub with gh-pages or somewhere else. Return the url to your webgl-build as a .txt file on [Optima](https://optima.jamk.fi/login1?ns=0) (=> Return folders => PCA3).
 
 ### Assignment PCA4
 
