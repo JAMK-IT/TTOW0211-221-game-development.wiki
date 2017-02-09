@@ -1,6 +1,6 @@
 # Course Grading
 
-**Under contsruction**
+**Under consruction**
 
 The Basics of Game Programming course is graded PASS or FAIL.
 
