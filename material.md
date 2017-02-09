@@ -10,6 +10,7 @@
 - [Beginning C# Scripting in Unity3D](https://www.youtube.com/playlist?list=PLFgjYYTq6xyhtVK6VzLiFe3pmBu-XSNlX)
 - [C# & Unity3D tutorials (in Finnish)](https://www.youtube.com/user/anssikoskenranta/videos)
 - [Unity3D & Blender video (in Finnish)](https://www.youtube.com/watch?v=UsY3oqyrHao)
+- [Object Pooling - Github](https://github.com/UnityPatterns/ObjectPool)
 
 ### Graphics
 
