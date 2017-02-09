@@ -39,9 +39,7 @@ Return your answers in Optima as .txt file (=> Return folders => PCA2)!
 
 ### Assignment PCA3
 
-Roll-a-Ball...
-
-Make a [WebGL-build](https://www.youtube.com/watch?v=rTFL3Apvz7U) of your tutorial and host it on student S-folder, [itch.io](https://itch.io/), [gamebucket.io](http://gamebucket.io/), on GitHub with gh-pages or somewhere else. Return the url to your webgl-build as a .txt file on Optima (=> Return folders => PCA3).
+Do the Roll-a-Ball tutorial from above and make a [WebGL-build](https://www.youtube.com/watch?v=rTFL3Apvz7U) of your tutorial and host it on student S-folder, [itch.io](https://itch.io/), [gamebucket.io](http://gamebucket.io/), on GitHub with gh-pages or somewhere else. Return the url to your webgl-build as a .txt file on Optima (=> Return folders => PCA3).
 
 ### Assignment PCA4
 
