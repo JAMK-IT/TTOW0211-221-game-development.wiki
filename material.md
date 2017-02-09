@@ -5,6 +5,8 @@
 ### Unity3D
 
 - [Unity3D tutorials](https://unity3d.com/learn/tutorials)
+- [Unity3D Manual](https://docs.unity3d.com/Manual/index.html)
+- [Unity3D Script Reference](https://docs.unity3d.com/ScriptReference/index.html)
 - [Beginning C# Scripting in Unity3D](https://www.youtube.com/playlist?list=PLFgjYYTq6xyhtVK6VzLiFe3pmBu-XSNlX)
 - [C# & Unity3D tutorials (in Finnish)](https://www.youtube.com/user/anssikoskenranta/videos)
 - [Unity3D & Blender video (in Finnish)](https://www.youtube.com/watch?v=UsY3oqyrHao)
