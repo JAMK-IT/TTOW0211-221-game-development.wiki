@@ -1,3 +1,3 @@
 # Game Design Document
 
-Blah blah...
+![](http://www.textfiles.com/underconstruction/jvjvidekiorigimagesuconstruct.gif)
