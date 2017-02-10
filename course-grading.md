@@ -1,6 +1,6 @@
 # Course Grading
 
-**Under consruction**
+![](http://www.textfiles.com/underconstruction/jvjvidekiorigimagesuconstruct.gif)
 
 The Basics of Game Programming course is graded **PASS** or **FAIL** based on the returned assignments.
 
