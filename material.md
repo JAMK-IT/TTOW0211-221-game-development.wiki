@@ -11,6 +11,7 @@
 - [C# & Unity3D tutorials (in Finnish)](https://www.youtube.com/user/anssikoskenranta/videos)
 - [Unity3D & Blender video (in Finnish)](https://www.youtube.com/watch?v=UsY3oqyrHao)
 - [Object Pooling - Github](https://github.com/UnityPatterns/ObjectPool)
+- [50 Tips For Working With Unity](https://web.archive.org/web/20160322212841/http://devmag.org.za/2012/07/12/50-tips-for-working-with-unity-best-practices/)
 
 ### Graphics
 
