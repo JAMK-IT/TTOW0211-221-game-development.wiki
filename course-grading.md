@@ -7,7 +7,7 @@ The Basics of Game Programming course is graded **PASS** or **FAIL** based on th
 Game Development Project is graded as follows:
 
 | Grade | Criteria |
-|:------:|:---------:|
+|:------|:---------|
 | 0 | The student does not meet the minimum criteria set for the course. |
 | 1 | The student participates in design and implementation of simple computer game prototype. |
 | 2 | The student can design and implement a game prototype in a game development group. The required documentation is brief and the assignment has been presented in a seminar. |
