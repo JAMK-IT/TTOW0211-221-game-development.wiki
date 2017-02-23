@@ -38,6 +38,7 @@
 
 ### Misc
 
+- https://www.youtube.com/watch?v=UvCri1tqIxQ&list=PLhyKYa0YJ_5C6QC36h5eApOyXtx98ehGi&index=3
 - [Overview of Agile methodology](http://www.slideshare.net/hareshkarkar/overview-of-agile-methodology)
 - [Introduction to game prototyping and research](http://www.slideshare.net/Gortag/game-prototyping-and-research) 
 
