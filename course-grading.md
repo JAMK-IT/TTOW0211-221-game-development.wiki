@@ -5,7 +5,7 @@ The **[Basics of Game Programming course](https://asio.jamk.fi/pls/asio/asio_ect
 2) Exercises and assignments for game programming with Unity 
 3) Game graphics assignments.
 
-**Game Development Project** is graded as follows:
+**[Game Development Project](https://asio.jamk.fi/pls/asio/asio_ectskuv1.kurssin_ks?ktun=TTOW0221&knro=&noclose=%20&lan=e)** is graded as follows:
 
 | Grade | Criteria |
 |:-----:|:---------|
