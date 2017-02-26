@@ -44,4 +44,4 @@ There are typically two phases when designing a game. First, you create and pitc
 ● Infernal ending (awesome ending line)
 ● Prepare yourself for questions. Be honest, be real, be confident.
 
-# Game Design Document
+# 2. Game Design Document
