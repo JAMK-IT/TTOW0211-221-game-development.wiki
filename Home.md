@@ -9,6 +9,9 @@
 
 - [Pre-course Assignments](pre-course-assignments)
 - Three mandatory assignments (consisting of "sub-assignments")
+  *	1) [Game design assignments](https://github.com/JAMK-IT/TTOW0211-221-game-development/wiki/Game-design-assignments)
+  *	2) Exercises and assignments for game programming with Unity 
+  *	3) Game graphics assignments
 
 ## Project Assignments
 
