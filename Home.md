@@ -14,4 +14,4 @@
 
 - [Game Project Plan](game-project-plan)
 - [Game Design Document](game-design-document)
-- see other assignments from info-project.md
+- [More info and other assignments](https://github.com/JAMK-IT/TTOW0211-221-game-development/blob/master/info-project.md)
