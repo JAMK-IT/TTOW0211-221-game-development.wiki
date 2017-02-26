@@ -1,4 +1,4 @@
-Write your answers with a editor you like and return your answers to Optima / Game design return folder.
+Write your answers with a editor you like and **return your answers to Optima / Game design return folder**.
 
 # A. Choose a game and analyze it
 1. What is the game
@@ -9,9 +9,9 @@ c) you keep on playing time after time (perhaps several years)?
 2. Why?
 
 3. Optional task (during the class):
-* create a pitch describing the game
-* pitch the game to an audience (without mentioning the name of the game or it's maker/publisher)
-* "point" will be given both to the one who finds the correct answer and to the pitcher
+a) create a pitch describing the game
+b) pitch the game to an audience (without mentioning the name of the game or it's maker/publisher)
+=> "point" will be given both to the one who finds the correct answer and to the pitcher
 
 # B) Pick a game from the previous task and continue on that for deeper analysis:
 
