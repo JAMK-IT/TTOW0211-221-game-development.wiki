@@ -1,6 +1,6 @@
 # Developing your personal game idea
 
-Select one of your game ideas and develop it a bit further.
+Select one of your game ideas and develop it a bit further. Tomorrow you will be forming your project teams and then pitching your game idea to other inside the group.
 
 Think about the idea you have for a game and answer the following questions:
 
