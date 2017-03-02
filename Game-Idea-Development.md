@@ -13,3 +13,5 @@ Think about the idea you have for a game and answer the following questions:
 - What is the game’s setting? Where does it take place?
 - Will the game be broken into levels? What might be the victory condition for a typical level?
 - Does the game have a narrative or story as it goes along? Summarize the plot in a sentence or two.
+
+You can also draw or search references to demonstrate and sell the idea to your group!
