@@ -1,4 +1,4 @@
-Write your answers with a editor you like and **return your answers to Optima / Game design return folder as a .txt file (or PDF if you want)**.
+Write your answers with a editor you like and **return your answers to Optima / Game design return folder as a .txt file (PDF, or .markdown if you want)**.
 
 # A. Choose a game and analyze it
 1. What is the game
