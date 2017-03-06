@@ -2,6 +2,10 @@
 
 ## Learning material
 
+### Programming
+
+- [Programming for the visually oriented](https://www.flickr.com/photos/carlemail/sets/72157632457019617/show/)
+
 ### Unity3D
 
 - [Unity3D tutorials](https://unity3d.com/learn/tutorials)
