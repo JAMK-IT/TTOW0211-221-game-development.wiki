@@ -16,4 +16,4 @@ Think about the idea you have for a game and answer the following questions:
 
 You can also draw or search references to demonstrate and sell the idea to your group!
 
-Name your assignment as a **'PersonalIdeaDevelopment'** and return your assignment to Optima as a .txt, .markdown or PDF.
+Name your assignment as a **'PersonalIdeaDevelopment'** and return your assignment to Optima as a .txt, .markdown or PDF in the **'Game design assignments'** folder!
