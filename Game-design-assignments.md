@@ -13,4 +13,4 @@ Note: Individual assignments are part of the Basics of Game programming course, 
 
 
 
-![](https://github.com/JAMK-IT/TTOW0211-221-game-development/blob/master/Assignments.png?raw=true)
+[Picture of **outdated** assignment structure](https://github.com/JAMK-IT/TTOW0211-221-game-development/blob/master/Assignments.png?raw=true)
