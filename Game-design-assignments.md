@@ -12,4 +12,5 @@ Note: Individual assignments are part of the Basics of Game programming course, 
 * assignment 4: learn from previous projects (first individual [post-mortem analysis](post-mortem-analysis), then combine them as one list for team, and finally during the end of the project write your own post-mortem document as part of the final report)
 
 
+
 ![](https://github.com/JAMK-IT/TTOW0211-221-game-development/blob/master/Assignments.png?raw=true)
