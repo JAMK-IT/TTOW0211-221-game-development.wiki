@@ -16,4 +16,4 @@ Think about the idea you have for a game and answer the following questions:
 
 You can also draw or search references to demonstrate and sell the idea to your group!
 
-Return your ideation to Optima as a .txt, .markdown or PDF!
+Return your assignment to Optima as a .txt, .markdown or PDF!
