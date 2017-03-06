@@ -8,6 +8,7 @@
 
 ### Unity3D
 
+- [Unity C# Examples](https://gist.github.com/samsheffield/96608e465091069d15fdaea29457ec85)
 - [Unity3D tutorials](https://unity3d.com/learn/tutorials)
 - [Unity3D Manual](https://docs.unity3d.com/Manual/index.html)
 - [Unity3D Script Reference](https://docs.unity3d.com/ScriptReference/index.html)
