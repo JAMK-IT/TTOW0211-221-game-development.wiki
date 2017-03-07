@@ -19,3 +19,4 @@
    - Is it already done, should you change something to fit the market better?
    - Technical aspects: Can you find enough resources and tutorials to help you? Does it need complex 3D models or can you use something easier?
 - Get familiar with tools you will be using, for example [Github](https://guides.github.com/), [Slack](https://jamk-it.slack.com)
+- Choose your communication method! You can for example create a private channel on Slack. Some have used Discord or WhatsApp as well. It's your choice but we encourage using Slack since we have our course channel there :)
