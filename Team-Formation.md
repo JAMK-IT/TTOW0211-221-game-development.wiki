@@ -20,6 +20,8 @@
      - Programming
      - Art
 
+We suggest that you have 5 persons in a group. That means you might have one role two times. Think about your game idea, is it programming heavy, or is it light on programming but heavy on graphical asset side? Is it based on music?
+
 ## Research
 
 - Decide which game idea you like the most
