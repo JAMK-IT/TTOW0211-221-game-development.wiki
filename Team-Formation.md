@@ -8,11 +8,11 @@
     - Whats good about the idea
     - What would you change about the idea
     - Does it fit the timescale, how would you scale it down
-    - What would be the MVP? How would you break it down to 
+    - What would be the MVP? How would you break it down to smaller pieces?
 
 ## Team Forming
 
-- Based on the game ideas youre interested, form teams of 4-6 (preferably 5)
+- Based on the game ideas you're interested, form teams of 4-6 (preferably 5)
  - Think about different roles
   - In every group there should be someone who has the main responsibility in:
      - Project Manager
