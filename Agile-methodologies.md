@@ -8,6 +8,8 @@ In this course we encourage you to use some kind of implementation of various ag
 
 So think about your game project. What would you see as a MVP? What features would there be? And how can you divide your project into sprints? What should be done after each sprint?
 
+![Build, measure, learn](https://marmelab.com/images/blog/010_build-measure-learn.jpg)
+
 ## Github
 
 We use Github as our project repositories. Github has a issue board which can be used as a Kanban, and a wiki which we can use as our documentation. If you don't want your project to be opensource, we do have private repositories to offer!
