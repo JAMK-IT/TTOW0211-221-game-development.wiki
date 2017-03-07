@@ -18,6 +18,7 @@ https://guides.github.com/
 
 - [Intro to SCRUM in Under 10 Minutes](https://www.youtube.com/watch?v=XU0llRltyFM)
 - [Intro to Kanban in Under 5 Minutes](https://www.youtube.com/watch?v=R8dYLbJiTUE)
+- [SCRUM Training Series](http://scrumtrainingseries.com/)
 - https://en.wikipedia.org/wiki/Minimum_viable_product
 - https://en.wikipedia.org/wiki/Scrum_(software_development)
 - https://en.wikipedia.org/wiki/Kanban_(development)
