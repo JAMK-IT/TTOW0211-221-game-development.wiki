@@ -8,7 +8,8 @@ In this course we encourage you to use some kind of implementation of various ag
 
 So think about your game project. What would you see as a MVP? What features would there be? And how can you divide your project into sprints? What should be done after each sprint?
 
-![Build, measure, learn](https://marmelab.com/images/blog/010_build-measure-learn.jpg)
+![](https://marmelab.com/images/blog/010_build-measure-learn.jpg)
+![](http://www.agilenutshell.com/assets/methods/scrum/scrum-overview.png)
 
 ## Github
 
