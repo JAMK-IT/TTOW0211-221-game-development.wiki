@@ -18,6 +18,8 @@ We use Github Classroom to deliver our projects. So when your team is ready and 
 
 https://guides.github.com/
 
+![](https://phirebase.com/wp-content/img/2016/12/octocat.png)
+
 ## Resources
 
 - [Intro to SCRUM in Under 10 Minutes](https://www.youtube.com/watch?v=XU0llRltyFM)
