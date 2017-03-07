@@ -25,8 +25,8 @@ We suggest that you have 5 persons in a group. That means you might have one rol
 - Decide which game idea you like the most
  - Research your game idea
    - Is it already done, should you change something to fit the market better?
-   - Does it fit the timescale, how would you scale it down
-   - What would be the MVP? How would you break it down to smaller pieces?
-   - Technical aspects: Can you find enough resources and tutorials to help you? Does it need complex 3D models or can you use something easier?
+    - Does it fit the timescale, how would you scale it down
+    - What would be the MVP? How would you break it down to smaller pieces?
+    - Technical aspects: Can you find enough resources and tutorials to help you? Does it need complex 3D models or can you use something easier?
 - Get familiar with tools you will be using, for example [Github](https://guides.github.com/), [Slack](https://jamk-it.slack.com)
 - Choose your communication method! You can for example create a private channel on Slack. Some have used Discord or WhatsApp as well. It's your choice but we encourage using Slack since we have our course channel there :)
