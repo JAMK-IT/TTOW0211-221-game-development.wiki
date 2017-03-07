@@ -1,13 +1,12 @@
 # Team Formation, Team Communication and Idea Pitching
 
-
 - Pitch your game ideas
  - Pitch your game idea in a small groups. If you're willing to, you can also pitch your idea in front!
  - Challenge each others ideas, have an conversation
     - Whats good about the idea
     - What would you change about the idea
     - Does it fit the timescale, how would you scale it down
-    - What would be the MVp
+    - What would be the MVP? How would you break it down to 
 - Based on the game ideas youre interested, form teams of 4-6 (preferably 5)
  - Think about different roles
   - In every group there should be someone who has the main responsibility in:
