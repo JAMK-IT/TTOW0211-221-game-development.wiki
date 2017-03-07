@@ -8,9 +8,11 @@ In this course we encourage you to use some kind of implementation of various ag
 
 So think about your game project. What would you see as a MVP? What features would there be? And how can you divide your project into sprints? What should be done after each sprint?
 
-## Github / Gitlab
+## Github
 
-We use Github or Gitlab as our project repositories. Github and Gitlab both have a issue board which can be used as a Kanban, and both have wiki which we can use as our documentation. If you don't want your project to be opensource, we do have private repositories to offer!
+We use Github as our project repositories. Github has a issue board which can be used as a Kanban, and a wiki which we can use as our documentation. If you don't want your project to be opensource, we do have private repositories to offer!
+
+We use Github Classroom to deliver our projects. So when your team is ready and you have a name, one of you should create a repository for you from here: https://classroom.github.com/group-assignment-invitations/bbbffcb8e42ed456f8ef1188ef0eab2b
 
 https://guides.github.com/
 
