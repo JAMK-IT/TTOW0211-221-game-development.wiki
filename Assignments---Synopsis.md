@@ -6,7 +6,7 @@ Write a 3-5 page synopsis about your teams game idea. Next week you will start y
 
 - Name of your game  
  - What name describes the core idea of the game?
- - What part of the game mechanic needs to be pulled up?  
+ - What part of the game mechanic needs to be emphasized?  
 - Short description
  - What is the game (with few words)?
  - What kind of game is it?
