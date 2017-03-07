@@ -11,14 +11,17 @@
 ## Team Forming
 
 - Based on the game ideas you're interested, form teams of 4-6 (preferably 5)
- - Think about different roles
+ - Discuss your roles in the project
   - In every group there should be someone who has the main responsibility in:
      - Project Manager
      - Game Designer
      - Programming
      - Art
+ - Come up with a name for your team!
 
 We suggest that you have 5 persons in a group. That means you might have one role two times. Think about your game idea, is it programming heavy, or is it light on programming but heavy on graphical asset side? Is it based on music?
+
+When you have your team set up, DM (Direct message) your team name and developers to Paavo on Slack. 
 
 ## Research
 
