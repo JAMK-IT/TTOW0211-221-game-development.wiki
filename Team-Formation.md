@@ -4,13 +4,13 @@
 - Pitch your game ideas
  - Pitch your game idea in a small groups. If you're willing to, you can also pitch your idea in front!
  - Challenge each others ideas, have an conversation
-  - Whats good about the idea
-  - What would you change about the idea
-  - Does it fit the timescale, how would you scale it down
-  - What would be the MVp
+   - Whats good about the idea
+   - What would you change about the idea
+   - Does it fit the timescale, how would you scale it down
+   - What would be the MVp
 - Based on the game ideas youre interested, form teams of 4-6 (preferably 5)
  - Think about different roles
-   - In every group there should be someone who has the main responsibility in:
+  - In every group there should be someone who has the main responsibility in:
      - Project Manager
      - Game Designer
      - Programming
