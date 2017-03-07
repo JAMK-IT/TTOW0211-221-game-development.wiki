@@ -36,7 +36,7 @@ When you have your team set up, DM (Direct message) your team name and developer
 
 ## After today...
 
-So at this point you need to have:
+So now you should have:
 - Team of 4-6 game developers
 - Name for your team
 - The base idea for your game
