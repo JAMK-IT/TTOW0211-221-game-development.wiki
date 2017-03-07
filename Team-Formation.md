@@ -11,6 +11,7 @@
 ## Team Forming
 
 - Based on the game ideas you're interested, form teams of 4-6 (preferably 5)
+ - Consult the TeamBuildingToolKit from Optima!
  - Discuss your roles in the project
   - In every group there should be someone who has the main responsibility in:
      - Project Manager
