@@ -33,3 +33,14 @@ When you have your team set up, DM (Direct message) your team name and developer
     - Technical aspects: Can you find enough resources and tutorials to help you? Does it need complex 3D models or can you use something easier?
 - Get familiar with tools you will be using, for example [Github](https://guides.github.com/), [Slack](https://jamk-it.slack.com)
 - Choose your communication method! You can for example create a private channel on Slack. Some have used Discord or WhatsApp as well. It's your choice but we encourage using Slack since we have our course channel there :)
+
+## After today...
+
+So at this point you need to have:
+- Team of 4-6 game developers
+- Name for your team
+- The base idea for your game
+- Some research done about your idea
+- Some method of communication
+
+Next week you will start doing a prototype of your game idea, the GDD (Game Definition/Design Document) and the GPP (Game Project Plan).
