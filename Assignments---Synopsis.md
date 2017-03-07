@@ -1,6 +1,6 @@
 # Assignment - Game Idea Synopsis
 
-Write a 2-3 page synopsis about your teams game idea. Next week you will start your game design document together based on the synopsis.
+Write a 3-5 page synopsis about your teams game idea. Next week you will start your game design document together based on the synopsis.
 
 ## Points for the synopsis
 
