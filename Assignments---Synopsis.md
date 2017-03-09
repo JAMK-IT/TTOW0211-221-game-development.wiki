@@ -4,6 +4,8 @@ Write a 2-3 page synopsis about your teams game idea. The idea of the synopsis i
 
 Next week you will start your game design document together based on the synopsis. GDD is 10-30 pages long, so I suggest you to spend some time already with the synopsis.
 
+Return a link to your synopsis (if it's on Github wiki or Google Drive for example), or a .txt .markdown or .pdf file on Optima!
+
 ## Points for the synopsis
 
 You can use these points to help you with the synopsis, but please don't just answer those one after the another.
