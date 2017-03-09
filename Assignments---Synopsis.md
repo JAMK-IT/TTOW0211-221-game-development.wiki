@@ -1,6 +1,8 @@
 # Assignment - Game Idea Synopsis
 
-Write a 3-5 page synopsis about your teams game idea. Next week you will start your game design document together based on the synopsis.
+Write a 2-3 page synopsis about your teams game idea. The idea of the synopsis is to sell the game for a investor or producer. Although you're just going to make a prototype, make the synopsis about the game as a whole! You can use a image in your synopsis if you want to.
+
+Next week you will start your game design document together based on the synopsis. GDD is 10-30 pages long, so I suggest you to spend some time already with the synopsis.
 
 ## Points for the synopsis
 
