@@ -6,6 +6,8 @@ Next week you will start your game design document together based on the synopsi
 
 ## Points for the synopsis
 
+You can use these points to help you with the synopsis, but please don't just answer those one after the another.
+
 - Name of your game  
  - What name describes the core idea of the game?
  - What part of the game mechanic needs to be emphasized?  
