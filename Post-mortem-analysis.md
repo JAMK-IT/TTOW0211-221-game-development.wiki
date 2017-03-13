@@ -3,6 +3,7 @@
 Examine first what went right and what went wrong in different game projects. Below some examples but please search postmortems by yourself as well!
 
 - https://www.youtube.com/watch?v=wNpjGvJwyL8&list=PLgwRNW5bpx2af-t9GtcFLh1R4Trkkm4xG Playlist of 38 post-mortems.
+- https://www.youtube.com/watch?v=NnkCujnYNSo Post-mortem of Doom
 - http://www.gamasutra.com/features/postmortem/
 - http://gamedesignreviews.com/reviews/excit-post-mortem/
 - http://www.gdcvault.com/play/1019341/Classic-Game-Postmortem-Kick
