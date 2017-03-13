@@ -9,6 +9,6 @@ Examine first what went right and what went wrong in different game projects. Be
 - http://www.gdcvault.com/play/1019341/Classic-Game-Postmortem-Kick
 - http://www.gamasutra.com/view/news/214930/QA_Hearthstone_heralds_new_challenges_for_Blizzard_on_mobile.php
 
-List 10 issues you should consider and remember when designing your own game. Return your list into your personal folder under Return folders.
+List 10 issues you should consider and remember when designing your own game. Refer to the mortem or mortems you used for your analysis. Return your list into your personal folder under Return folders.
 
 After starting your own game project, share this list with your project team and create a new list for your team. When finishing your project, check the list again: should you add or remove something? Finally, share the list with other teams during your presentation, and return it to be shown to others.
