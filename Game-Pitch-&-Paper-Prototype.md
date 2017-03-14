@@ -4,7 +4,7 @@ For the next week you will prepare a pitch about your chosen game idea and a pap
 
 ## Pitch
 
-Prepare a 1-3min pitch about your game.
+Prepare a 1-3min pitch about your game for next week. It will be presented in front of the class. Everyone doesn't need to be on front but everyone should participate making the pitch!
 
 For the pitch instructions please see the Game Pitch Toolbox from the [Optima material folder](https://optima.jamk.fi/)
 
