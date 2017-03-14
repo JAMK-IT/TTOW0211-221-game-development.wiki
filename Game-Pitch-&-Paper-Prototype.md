@@ -25,6 +25,7 @@ Break down few of your game mechanics to paper prototype or prototypes. Think ab
 - http://gamedevelopertips.com/paper-prototyping-game-development/
 - [Disney's Jamie Antonisses Lecture on GDC14](https://www.youtube.com/watch?v=taxcb_5lEI8) 
 - [Lecture about game paper prototyping on Indienomicon](https://www.youtube.com/watch?v=C8FKulklsoI)
+- [Prototype of SPORE and other cool design stuff!](http://www.stonetronix.com/gdc-2009/)
 - https://www.youtube.com/watch?v=k-nfWQLmlMk
 - https://www.youtube.com/watch?v=-kPvQpJazUY
 - https://www.youtube.com/watch?v=x48qOA2Z_xQ 
