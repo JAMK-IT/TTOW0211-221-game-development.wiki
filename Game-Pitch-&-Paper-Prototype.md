@@ -24,8 +24,9 @@ Break down few of your game mechanics to paper prototype or prototypes. Think ab
 
 - http://gamedevelopertips.com/paper-prototyping-game-development/
 - https://www.youtube.com/watch?v=C8FKulklsoI Lecture about game paper prototyping
-- https://www.youtube.com/watch?v=k-nfWQLmlMk Example of a game paper prototype
-- https://www.youtube.com/watch?v=x48qOA2Z_xQ Example of a game paper prototype
+- https://www.youtube.com/watch?v=k-nfWQLmlMk
+- https://www.youtube.com/watch?v=-kPvQpJazUY
+- https://www.youtube.com/watch?v=x48qOA2Z_xQ 
 
 Make a video of your prototype and return the url to your video in [Optima](https://optima.jamk.fi) in a .txt file for example!
 
