@@ -20,14 +20,11 @@ You can also consider these points as well:
 
 ## Paper Prototype
 
-Break down few of your game mechanics to paper prototype or prototypes. Think about me as a publisher or investor who wants to be sure he understands the base mechanic before I'll publish or buy your game. There are many ways to do this, here are some resources:
+Break down few of your game mechanics to paper prototype or prototypes. Think about me as a publisher or investor who wants to be sure he understands the base mechanic before I'll publish or buy your game. You can also present level design with prototypes. There are many ways to do this, here are some resources:
 
-- http://www.slideshare.net/Gortag/game-prototyping-and-research
+- http://gamedevelopertips.com/paper-prototyping-game-development/
 - https://www.youtube.com/watch?v=k-nfWQLmlMk
 - https://www.youtube.com/watch?v=x48qOA2Z_xQ
 
-If it's hard to demonstrate your ideas on paper, you can also make a prototype with tools like FluidUI, Ninjamock, Inivison etc...
-
-Make a video of your prototype and return the url to your video in [Optima](https://optima.jamk.fi)
-
+Make a video of your prototype and return the url to your video in [Optima](https://optima.jamk.fi) in a .txt file for example!
 
