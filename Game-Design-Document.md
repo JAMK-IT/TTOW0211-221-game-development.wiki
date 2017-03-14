@@ -40,20 +40,14 @@ There are typically three phases when designing a game. First, you create your g
 * Who is developing the game and what parts of it?
 * How long does it take to make this game?
 
-## PITCH
-* Exploding entrance (Slogan)
-* Name THREE best things in this game
-* How you are separated from the crowd?
-* Your team and your background?
-* How the game sells?
-* Infernal ending (awesome ending line)
-* Prepare yourself for questions. Be honest, be real, be confident.
-
 # 2. Game Design Document
+
+Game Design Document is the so called "Bible of game development project". 
 
 Templates and examples:
 
 - https://code.tutsplus.com/articles/effectively-organize-your-games-development-with-a-game-design-document--active-10140
+- http://www.gamasutra.com/blogs/JasonBakker/20090604/84211/A_GDD_Template_for_the_Indie_Developer.php?print=1
 - https://docs.google.com/document/d/1V-fLxDs-qHJKQ6YYXmWGjy0V8jnaW9cFiEGixCrXDx8/edit
 - https://docs.google.com/document/d/1-I08qX76DgSFyN1ByIGtPuqXh7bVKraHcNIA25tpAzE/edit?usp=sharing
 - There is also one template markdown document in the repository.
