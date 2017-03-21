@@ -33,6 +33,7 @@
 
 ### GIT
 
+- [Git web tutorial](https://try.github.io)
 - [Git guide](http://rogerdudler.github.io/git-guide/)
 - [The Definitivie gitignore for Unity3D projects](http://kleber-swf.com/the-definitive-gitignore-for-unity-projects/)
 
