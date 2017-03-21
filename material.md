@@ -50,6 +50,7 @@
 
 ## Other resources
 
+- http://www.procedural-worlds.com/blog/best-free-unity-assets-categorised-mega-list/
 - http://www.androidnames.com/development/tools-resources-to-create-game-assets-for-android/
 - [A massive source for any gamedev material](https://game-development.zeef.com/david.arcila)
 - [From prototype to game release](http://imgur.com/gallery/1oM5t/new)
