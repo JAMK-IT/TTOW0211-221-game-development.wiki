@@ -1,7 +1,5 @@
 # Game idea description (concept) => Game Design Document
 
-![](http://www.textfiles.com/underconstruction/jvjvidekiorigimagesuconstruct.gif)
-
 There are typically three phases when designing a game. First, you create your game idea (and pitch it) to others and then you deside whether your game will be developed. If your game idea passes this gate, then you start writing the actual game design document and, as the third phase, the actual project plan including schedule, budget etc. See [http://www.gamasutra.com/view/feature/131632/creating_a_great_design_document.php](http://www.gamasutra.com/view/feature/131632/creating_a_great_design_document.php) for more details.
 
 # 1. Create synopsis / "concept paper" / game idea description
