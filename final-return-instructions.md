@@ -1,6 +1,6 @@
 # Final Return Instructions
 
-Return all of these.
+Return all of these. Game Developers Journal is optional
 
 ## Personal Assignments
 
@@ -9,6 +9,7 @@ Return all of these.
 - PCA4
 - Game Evaluation Assignment
 - Postmortem assignment
+- Personal idea development (it can be found from your journal as well)
 
 ## Project Assignments
 
