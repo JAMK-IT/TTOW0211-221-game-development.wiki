@@ -2,7 +2,7 @@
 
 Return all of these. Game Developers Journal is optional
 
-## Personal Assignments
+## Personal Assignments (Basics of Game Development)
 
 - PCA2
 - PCA3
@@ -11,7 +11,7 @@ Return all of these. Game Developers Journal is optional
 - Postmortem assignment
 - Personal idea development (it can be found from your journal as well)
 
-## Project Assignments
+## Project Assignments (Game Development Project)
 
 - GPP
 - GDD
